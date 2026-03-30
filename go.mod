@@ -14,7 +14,7 @@ require (
 	github.com/bep/golibsass v1.1.0
 	github.com/bep/gowebp v0.2.0
 	github.com/bep/lazycache v0.2.0
-	github.com/bep/overlayfs v0.6.0
+	github.com/bep/overlayfs v0.10.0
 	github.com/bep/tmc v0.5.1
 	github.com/clbanning/mxj/v2 v2.5.7
 	github.com/cli/safeexec v1.0.0
@@ -129,4 +129,4 @@ require (
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
-go 1.18
+go 1.23
